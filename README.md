@@ -235,6 +235,4 @@ Document data extraction pipeline combining OCR and computer vision.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&text=Thanks%20for%20visiting!&fontSize=22&fontColor=ffffff&animation=fadeIn&fontAlignY=75"/>
 
-**Happy Coding 👨‍💻**
-
 </div>
