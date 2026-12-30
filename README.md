@@ -18,7 +18,7 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=vijaya-lakshmi55&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" />
+  <img src="https://komarev.com/ghpvc/?username=Vijayaneduri&style=for-the-badge&color=6C63FF&label=PROFILE+VIEWS" />
 </p>
 
 </div>
@@ -200,11 +200,9 @@ Townhall Tambola, Quiz and Crossword for clients including Carelon and Deloitte,
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=vijaya-lakshmi55&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" width="49%"/>
-<img src="https://streak-stats.demolab.com/?user=vijaya-lakshmi55&theme=tokyonight&hide_border=true" width="49%"/>
+<img src="https://streak-stats.demolab.com/?user=Vijayaneduri&theme=tokyonight&hide_border=true" width="70%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vijaya-lakshmi55&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" width="49%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vijaya-lakshmi55&theme=tokyo-night&hide_border=true" width="49%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vijayaneduri&theme=tokyo-night&hide_border=true" width="98%"/>
 
 </div>
 
@@ -213,7 +211,7 @@ Townhall Tambola, Quiz and Crossword for clients including Carelon and Deloitte,
 ## 🏅 Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=vijaya-lakshmi55&theme=tokyonight&no-frame=true&row=1&column=7"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Vijayaneduri&theme=tokyonight&no-frame=true&row=1&column=7"/>
 </div>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
